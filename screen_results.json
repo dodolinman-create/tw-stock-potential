@@ -3,48 +3,6 @@
   "total": 2,
   "results": [
     {
-      "symbol": "1476.TW",
-      "name": "儒鴻",
-      "close": 380.5,
-      "ma20": 371.27,
-      "volume": 1905,
-      "date": "2026-12-03",
-      "foreign_buy": true,
-      "trust_buy": true,
-      "foreign_amount": 839316,
-      "trust_amount": 430933,
-      "sector": "紡織纖維",
-      "pattern": "A"
-    },
-    {
-      "symbol": "1477.TW",
-      "name": "聚陽",
-      "close": 265.0,
-      "ma20": 227.45,
-      "volume": 5463,
-      "date": "2026-12-03",
-      "foreign_buy": true,
-      "trust_buy": false,
-      "foreign_amount": 5827059,
-      "trust_amount": -85225,
-      "sector": "紡織纖維",
-      "pattern": "B"
-    },
-    {
-      "symbol": "2254.TW",
-      "name": "巨鎧精密-創",
-      "close": 113.0,
-      "ma20": 110.6,
-      "volume": 2744,
-      "date": "2026-12-03",
-      "foreign_buy": true,
-      "trust_buy": false,
-      "foreign_amount": 1110284,
-      "trust_amount": 0,
-      "sector": "汽車工業",
-      "pattern": "A"
-    },
-    {
       "symbol": "2412.TW",
       "name": "中華電",
       "close": 166.0,
