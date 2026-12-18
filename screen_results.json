@@ -29,62 +29,6 @@
       "trust_amount": 22088000,
       "sector": "航運業",
       "pattern": "A"
-    },
-    {
-      "symbol": "3045.TW",
-      "name": "台灣大",
-      "close": 129.5,
-      "ma20": 125.25,
-      "volume": 14331,
-      "date": "2026-12-16",
-      "foreign_buy": true,
-      "trust_buy": false,
-      "foreign_amount": 5257868,
-      "trust_amount": -2975886,
-      "sector": "通信網路業",
-      "pattern": "A"
-    },
-    {
-      "symbol": "3293.TWO",
-      "name": "鈊象",
-      "close": 797.0,
-      "ma20": 795.5,
-      "volume": 2695,
-      "date": "2026-12-16",
-      "foreign_buy": true,
-      "trust_buy": true,
-      "foreign_amount": 4219052,
-      "trust_amount": 4219052,
-      "sector": "文化創意業",
-      "pattern": "A"
-    },
-    {
-      "symbol": "4105.TWO",
-      "name": "東洋",
-      "close": 87.1,
-      "ma20": 81.73,
-      "volume": 1098,
-      "date": "2026-12-16",
-      "foreign_buy": true,
-      "trust_buy": true,
-      "foreign_amount": 1307582,
-      "trust_amount": 1307582,
-      "sector": "生技醫療業",
-      "pattern": "A"
-    },
-    {
-      "symbol": "8415.TWO",
-      "name": "大國鋼",
-      "close": 50.8,
-      "ma20": 46.57,
-      "volume": 1719,
-      "date": "2026-12-16",
-      "foreign_buy": true,
-      "trust_buy": true,
-      "foreign_amount": 1157143,
-      "trust_amount": 1157143,
-      "sector": "鋼鐵工業",
-      "pattern": "B"
     }
   ],
   "candidates": [
